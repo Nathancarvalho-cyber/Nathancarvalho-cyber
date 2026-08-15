@@ -1,18 +1,18 @@
 # 👋 Olá, eu sou Nathan David
 
 <div align="center">
-  
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E86DE&center=true&vCenter=true&width=700&lines=Cybersecurity+%7C+Cloud+%7C+IAM+%7C+Microsoft+365" alt="Typing SVG" />
-  
+
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1200&color=2E86DE&center=true&vCenter=true&width=800&lines=Cybersecurity+Engineer;Cloud+Security;IAM+Specialist;Microsoft+365+Expert" alt="Typing SVG" />
+
   <p>
-    <a href="https://www.linkedin.com/in/seu-linkedin" target="_blank">
+    <a href="https://www.linkedin.com/in/nathandavidcarvalho" target="_blank">
       <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
     </a>
-    <a href="https://github.com/seu-usuario" target="_blank">
+    <a href="https://github.com/Nathan-DavidCarvalho" target="_blank">
       <img alt="GitHub" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
     </a>
-    <a href="mailto:seuemail@email.com">
-      <img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <a href="mailto:nathandavidcarvalho@gmail.com">
+      <img alt="nathandavidcarvalho@gmail.com" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
     </a>
   </p>
 
@@ -42,7 +42,7 @@ Atualmente, trabalho como Técnico de Informática N1, atuando com:
 - Google Workspace
 - Segurança de endpoints e ambientes corporativos
 
-Meu objetivo é aplicar minha base em infraestrutura para evoluir de forma estratégica em áreas como:
+Meu objetivo é aplicar minha base em infraestrutura para evoluir estrategicamente em:
 - Cybersecurity
 - Cloud Security
 - IAM
@@ -84,7 +84,9 @@ Meu objetivo é aplicar minha base em infraestrutura para evoluir de forma estra
 - Infraestrutura de TI
 - Gestão de ativos
 - Suporte remoto e presencial
+- GLPI
 - Documentação técnica
+- SLA
 
 ---
 
