@@ -12,7 +12,7 @@
       <img alt="GitHub" src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
     </a>
     <a href="mailto:nathandavidcarvalho@gmail.com">
-      <img alt="nathandavidcarvalho@gmail.com" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+      <img alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
     </a>
   </p>
 
@@ -20,8 +20,8 @@
 
 ### 🛡️ Cybersecurity | ☁️ Cloud | 🔐 IAM | 🔵 Microsoft
 
-Profissional de Tecnologia da Informação com experiência em suporte técnico, infraestrutura de TI e administração de ambientes Microsoft.  
-Atualmente cursando Tecnologia em Segurança Cibernética, com foco em Cybersecurity, Cloud Security, Identity & Access Management (IAM) e segurança em ambientes Microsoft.
+Profissional de Tecnologia da Informação, formado em Gestão da Tecnologia da Informação, e atualmente cursando Tecnologia em Segurança Cibernética.  
+Com experiência em suporte técnico, infraestrutura de TI e administração de ambientes Microsoft, estou direcionando minha trajetória para áreas de Cybersecurity, Cloud Security, Identity & Access Management (IAM) e segurança em ambientes Microsoft.
 
 🎓 Certificação Microsoft: **AZ-900 – Microsoft Azure Fundamentals**
 
@@ -39,10 +39,9 @@ Atualmente, trabalho como Técnico de Informática N1, atuando com:
 - Exchange Online
 - SharePoint
 - OneDrive
-- Google Workspace
 - Segurança de endpoints e ambientes corporativos
 
-Meu objetivo é aplicar minha base em infraestrutura para evoluir estrategicamente em:
+Meu objetivo é aplicar minha base em infraestrutura para evoluir de forma estratégica em áreas como:
 - Cybersecurity
 - Cloud Security
 - IAM
@@ -73,20 +72,16 @@ Meu objetivo é aplicar minha base em infraestrutura para evoluir estrategicamen
 - Segurança de ambientes Microsoft
 - Microsoft Defender
 - Kaspersky Endpoint Security
-- ESET
 - Tratamento e escalonamento de incidentes
 
 ### 💻 Infraestrutura
-- Windows
 - Active Directory
 - Suporte N1/N2
 - Troubleshooting
 - Infraestrutura de TI
 - Gestão de ativos
 - Suporte remoto e presencial
-- GLPI
 - Documentação técnica
-- SLA
 
 ---
 
